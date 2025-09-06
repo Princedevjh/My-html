@@ -1,0 +1,115 @@
+YN
+
+Your Name
+
+Designer • Developer • Creator
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="btn" onclick="scrollToContact()">Hire me</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Crafted for digital-first brands</div>
+      <h1>Beautiful, fast, and accessible web experiences.</h1>
+      <p class="lead">I design modern interfaces and build lightweight front-end applications that feel fast and polished. This template is an example — replace text and images to make it yours.</p>
+
+      <div class="features" aria-hidden="true">
+        <div class="feature card">
+          <b>Design</b>
+          <small class="muted">UI/UX, prototypes</small>
+        </div>
+        <div class="feature card">
+          <b>Build</b>
+          <small class="muted">HTML, CSS, JS</small>
+        </div>
+        <div class="feature card">
+          <b>Ship</b>
+          <small class="muted">Deploy & maintain</small>
+        </div>
+      </div>
+
+      <div style="margin-top:22px">
+        <button class="btn" onclick="downloadDemo()">Download HTML</button>
+        <a href="#contact" style="margin-left:12px;color:var(--muted);font-weight:700;text-decoration:none">Or message me</a>
+      </div>
+    </div>
+
+    <aside class="card">
+      <h3 style="margin-top:0">Quick demo</h3>
+      <p style="color:var(--muted)">This panel can show a mini-profile, recent projects, or a live preview. Replace with an image or interactive component.</p>
+
+      <div style="margin-top:12px" class="grid">
+        <div class="item">Project A<br><small style="color:var(--muted)">Landing</small></div>
+        <div class="item">Project B<br><small style="color:var(--muted)">App UI</small></div>
+        <div class="item">Project C<br><small style="color:var(--muted)">Design</small></div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="services" style="margin-top:28px">
+    <h2 style="margin:0 0 12px">What I do</h2>
+    <div class="grid">
+      <div class="item card">
+        <h4 style="margin:0 0 8px">Web Design</h4>
+        <p style="margin:0;color:var(--muted)">From wireframes to pixel-perfect mockups and prototypes.</p>
+      </div>
+      <div class="item card">
+        <h4 style="margin:0 0 8px">Frontend Development</h4>
+        <p style="margin:0;color:var(--muted)">Responsive HTML/CSS/JS — performant and accessible.</p>
+      </div>
+      <div class="item card">
+        <h4 style="margin:0 0 8px">Consulting</h4>
+        <p style="margin:0;color:var(--muted)">Strategy, design systems, and product reviews.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="margin-top:28px">
+    <h2 style="margin:0 0 12px">Get in touch</h2>
+    <div class="card" style="padding:18px;display:grid;grid-template-columns:1fr 380px;gap:18px;align-items:start">
+      <div>
+        <p style="margin:0 0 12px;color:var(--muted)">Want to work together? Send a message — this form is static (no backend). Copy the HTML into your site or wire up your preferred form service.</p>
+
+        <form onsubmit="handleForm(event)">
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Your email" required>
+          <textarea id="message" rows="5" placeholder="Message" required></textarea>
+          <div style="display:flex;gap:8px;margin-top:6px">
+            <button class="btn" type="submit">Send</button>
+            <button type="button" style="background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:var(--muted);cursor:pointer" onclick="clearForm()">Clear</button>
+          </div>
+        </form>
+
+        <div id="status" style="margin-top:12px;color:var(--muted);font-size:14px"></div>
+      </div>
+
+      <aside style="color:var(--muted)">
+        <h4 style="margin:0 0 8px">Contact info</h4>
+        <p style="margin:0">Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p style="margin:8px 0 0">Location: Remote</p>
+
+        <div style="margin-top:18px">
+          <small style="color:var(--muted)">Social</small>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a href="#">Twitter</a>
+            <a href="#">Dribbble</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>© <span id="year"></span> Your Name — Built with ♥</div>
+</footer>
